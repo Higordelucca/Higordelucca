@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  Trabalho com análise de dados, automação de rotinas e desenvolvimento de aplicações.
-  Uso R para organizar dados e gerar relatórios, e Python para criar ferramentas.
+  Trabalho com análise de dados, desenvolvimento de aplicações, econometria e macroeconomia.
+  Uso R para organizar dados e gerar relatórios e fazer modelos preditivos, e Python para criar ferramentas.
 </p>
 
 ## Tecnologias

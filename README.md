@@ -1,18 +1,20 @@
 <p align="center">
-  <img src="assets/banner.jpg" alt="Higor De Lucca — Dados, Automação e Desenvolvimento" width="100%">
+  <img src="assets/banner-econometria.jpg" alt="Higor Delucca — Econometria &amp; Data Analytics" width="100%">
 </p>
 
-<p align="center">
-  Trabalho com análise de dados, desenvolvimento de aplicações, econometria e macroeconomia.
-  Uso R para organizar dados e gerar relatórios e fazer modelos preditivos, e Python para criar ferramentas.
-</p>
+Sou estudante de Economia na **Unesc**, em Criciúma, com foco em **econometria e análise quantitativa**. Uso R para tratar dados, gerar relatórios e construir modelos preditivos, Python para desenvolver ferramentas e Power BI para visualizar indicadores.
+
+## Pesquisa e interesses
+
+- **TCC em risco de insolvência.** Investigo quais fatores econômicos e financeiros estão associados à insolvência de companhias abertas brasileiras. Uso regressão logística para eventos raros e dados da CVM e do Banco Central.
+- **Finanças e mercados.** Estudo macroeconomia, séries temporais e trading quantitativo, com foco em projeções e análises de volume e volatilidade.
 
 ## Tecnologias
 
 <p>
   <img src="https://img.shields.io/badge/R-155E75?style=for-the-badge&amp;logo=r&amp;logoColor=white" alt="R">
   <img src="https://img.shields.io/badge/Python-1E4976?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/HTML-43327A?style=for-the-badge&amp;logo=html5&amp;logoColor=white" alt="HTML">
+  <img src="https://img.shields.io/badge/Power%20BI-43327A?style=for-the-badge" alt="Power BI">
   <img src="https://img.shields.io/badge/Git-263653?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git">
   <img src="https://img.shields.io/badge/GitHub%20Actions-214C73?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions">
 </p>

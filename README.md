@@ -11,10 +11,22 @@ Sou estudante de Economia na **Unesc**, em Criciúma, com foco em **econometria 
 
 ## Tecnologias
 
+**Análise de dados, modelagem e visualização**
+
 <p>
   <img src="https://img.shields.io/badge/R-155E75?style=for-the-badge&amp;logo=r&amp;logoColor=white" alt="R">
   <img src="https://img.shields.io/badge/Python-1E4976?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/SQL%20%2F%20SQLite-263653?style=for-the-badge&amp;logo=sqlite&amp;logoColor=white" alt="SQL com SQLite">
   <img src="https://img.shields.io/badge/Power%20BI-43327A?style=for-the-badge" alt="Power BI">
+  <img src="https://img.shields.io/badge/Excel-206451?style=for-the-badge" alt="Excel">
+</p>
+
+Uso `dplyr` e `tidyr` no tratamento de dados, `forecast` em projeções de séries temporais e Matplotlib em gráficos no Python.
+
+**Automação e controle de versão**
+
+<p>
+  <img src="https://img.shields.io/badge/Bash-155E75?style=for-the-badge&amp;logo=gnubash&amp;logoColor=white" alt="Bash">
   <img src="https://img.shields.io/badge/Git-263653?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git">
   <img src="https://img.shields.io/badge/GitHub%20Actions-214C73?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions">
 </p>

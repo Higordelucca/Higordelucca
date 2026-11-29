@@ -2,7 +2,7 @@
   <img src="assets/banner-econometria.jpg" alt="Higor Delucca — Econometria &amp; Data Analytics" width="100%">
 </p>
 
-Sou estudante de Economia na **Unesc**, em Criciúma, com foco em **econometria e análise quantitativa**. Uso R para tratar dados, gerar relatórios e construir modelos preditivos, Python para desenvolver ferramentas e Power BI para visualizar indicadores.
+Sou estudante de Economia com foco em **econometria e análise quantitativa**. Uso R para tratar dados, gerar relatórios e construir modelos preditivos, Python para desenvolver ferramentas e Power BI para visualizar indicadores.
 
 ## Pesquisa e interesses
 
